@@ -4,3 +4,4 @@
 * raccogli materiale slide
 * prepara le slide 
 * prepara presentazione
+* letture consigliate
